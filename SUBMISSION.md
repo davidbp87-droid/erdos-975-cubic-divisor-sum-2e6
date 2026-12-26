@@ -1,6 +1,9 @@
 Erdős #975 — partial result (finite exact computation for one cubic;
 problem remains open, no prize claimed).
 
+> **Correction / citation update (2026-12-26).** Another reader's values to 10^8 (hn6h5c) are partially confirmed by this package (submission 6lex6u): present this as a confirmation in the lower range, not as a new extension. Extension/novelty wording below is withdrawn in that respect. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
 For f(n) = n³+2 (irreducible by Eisenstein), exact
 T(X) = Σ_{n≤X} τ(n³+2) through X = 2,000,000:
 T(2·10⁶) = 45,289,846, ratio T/(X log X) = 1.560787;
@@ -11,7 +14,7 @@ erdosproblemaday working report (29 Jul 2026) already computed T(X)
 through X = 200,000 for this cubic, reduced the asymptotic to
 long-modulus discrepancy cancellation, and predicted the natural
 constant 3R ≈ 1.522186; all its checkpoints are reproduced exactly
-here and the new content is only the 10× extension to 2·10⁶, not
+here and this is a confirmation in the lower range of hn6h5c values to 10^8 (partially confirmed), not a new extension,
 located in sources searched. No erdosproblemaday submission and no
 December-2026 Zenodo/DataCite record for #975 were located; OEIS
 A147807 (quadratic-case partial sums) has a b-file to n = 10000 and

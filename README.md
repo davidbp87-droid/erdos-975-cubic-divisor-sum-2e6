@@ -1,5 +1,8 @@
 # Erdős #975 — exact divisor sum for n³+2 to X = 2·10⁶
 
+> **Correction / citation update (2026-12-26).** Another reader's values to 10^8 (hn6h5c) are partially confirmed by this package (submission 6lex6u): present this as a confirmation in the lower range, not as a new extension. Extension/novelty wording below is withdrawn in that respect. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
 Finite partial result only. Erdős problem #975 (does
 Σ_{n≤X} τ(f(n)) ~ c(f) X log X for every irreducible non-constant
 f ∈ ℤ[x]?) remains open; no prize is claimed and this does not solve it.
@@ -51,8 +54,7 @@ Declared honestly: this problem is not untouched by anyone.
   f(n) = n³+2: exact T(X) through X = 200,000, the reduction of the
   asymptotic to long-modulus discrepancy cancellation, and the
   predicted constant 3R ∈ [1.522185430190, 1.522187713469]. All eight
-  of its checkpoint values are reproduced exactly here; the new
-  content is the extension to X = 2·10⁶ (10×), not located in the
+  of its checkpoint values are reproduced exactly here; this confirms, in the lower range, another reader's values to 10^8 (hn6h5c, partially confirmed; see correction above); it is not a new extension. Earlier wording called it an extension to X = 2·10⁶, not located in the
   sources searched.
 - No erdosproblemaday submission for #975 and no December-2026
   Zenodo/DataCite record for #975 were located in searches on
